@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://mbbenavent.vilanovailageltru.info/sitemap.xml
