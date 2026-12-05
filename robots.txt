@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://mbbenavent.vilanovailageltru.info/sitemap.xml
+Sitemap: https://m-b-benavent.vilanovailageltru.info/sitemap.xml

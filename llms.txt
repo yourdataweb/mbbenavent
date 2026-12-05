@@ -1,10 +1,10 @@
 # M.B.Benavent
 
-> Botiga de la llar a Ronda Ibèrica, 139, Vilanova i la Geltrú. M.B.Benavent, amb atenció directa i telèfon de contacte.
+> Botiga de la llar a Ronda Ibèrica, 139, , Vilanova i la Geltrú. M.B.Benavent, amb atenció directa i telèfon de contacte.
 
 Botiga de la llar · Vilanova i la Geltrú.
 
-M.B.Benavent és botiga de la llar a Ronda Ibèrica, 139, a Vilanova i la Geltrú.
+M.B.Benavent és botiga de la llar a Ronda Ibèrica, 139, , a Vilanova i la Geltrú.
 El que es fa aquí es fa amb qui ho necessita al davant: s'escolta què cal, es diu què es pot fer i es treballa amb el temps que necessita cada cas.
 
 ## Què s'hi fa
@@ -47,11 +47,11 @@ Trucar, explicar què cal i acordar quan es fa.
 
 ## Languages
 
-- [Català](https://mbbenavent.vilanovailageltru.info/) — default
-- [Español](https://mbbenavent.vilanovailageltru.info/es/)
-- [English](https://mbbenavent.vilanovailageltru.info/en/)
+- [Català](https://m-b-benavent.vilanovailageltru.info/) — default
+- [Español](https://m-b-benavent.vilanovailageltru.info/es/)
+- [English](https://m-b-benavent.vilanovailageltru.info/en/)
 
 ## Canonical
 
-- Home: https://mbbenavent.vilanovailageltru.info
-- Sitemap: https://mbbenavent.vilanovailageltru.info/sitemap.xml
+- Home: https://m-b-benavent.vilanovailageltru.info
+- Sitemap: https://m-b-benavent.vilanovailageltru.info/sitemap.xml
